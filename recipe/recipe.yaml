@@ -1,5 +1,5 @@
 context:
-  version: "0.21"
+  version: "0.22"
 
 package:
   name: otmorris
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/openturns/otmorris/archive/v${{ version }}.tar.gz
-  sha256: 2a1085e62f0eb95a7da4d8b03fc70ee04856e35b1e20a651d6f851a1b8a65a4e
+  sha256: 6bd4d82cf78fa6a695f9955df5b630ce29e17b4b5f9264627635ebcebd010750
 
 build:
   number: 0
